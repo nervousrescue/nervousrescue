@@ -1,5 +1,5 @@
 <div align='center'>
- <i>vampires will never hurt you</i>
+ <i>to me you are a work of art</i>
  <br>
  <br>
 <img src='https://github.com/nervousrescue/nervousrescue/blob/main/3.png' title='god grant me the serenity to accept the things i cannot change, the courage to change the things i can, and the wisdom the know the difference'
