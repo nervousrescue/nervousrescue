@@ -1,6 +1,4 @@
 <div align='center'>
- <br>
- <br>
 <img src='rhinkasf.gif' title='!'
 <br>
 
