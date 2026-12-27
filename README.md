@@ -1,5 +1,4 @@
 <div align='center'>
- <i>to me you are a work of art</i>
  <br>
  <br>
 <img src='rhinkasf.gif' title='!'
